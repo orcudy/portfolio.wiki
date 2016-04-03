@@ -1,4 +1,4 @@
-### Picam
+![](https://github.com/orcudy/index/images/picam.jpg)
 
 Picam is a mobile camera system controlled via an iOS application. It was built on the Raspberry Pi platform and consisted of three primary subsystems: a movement system, a communication system, and a control system. 
 
