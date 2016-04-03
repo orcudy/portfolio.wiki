@@ -1,4 +1,4 @@
-![](https://github.com/orcudy/index/images/medusa.jpg)
+![](https://github.com/orcudy/index/blob/master/images/medusa.jpg)
 
 Medusa is a two-wheeled robot built on the Arduino platform capable of autonomously navigating mazes without touching any walls. Medusa consists of three primary subsystems: a sensing system, a control system, and a movement system.
 
