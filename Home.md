@@ -26,7 +26,7 @@ Buttercups was an ecommerce project that private labeled pushup bras. The photos
 * Melona | [Photoshoot](https://www.dropbox.com/sh/8svs4cqmbe71ouf/AABbw0IflgiaUskCkEcSrs7Aa?dl=0) | [Video Ad](https://youtu.be/zq4Tb_XMaAA)  
 Similar to Buttercups, Melona was a private label ecommerce project. I was responsible for the entire creative process.
 
-* Chris Orcutt | [Girlfriend](https://www.facebook.com/music.CJO/videos/626257534088033/) | [Don't Know What's Happening](https://www.facebook.com/music.CJO/videos/626255160754937/) | [Know You Gotta Man](https://www.facebook.com/music.CJO/videos/598399383540515/) | [Full 5 Song Set in Seattle, WA](https://www.facebook.com/orcudy/videos/1565031503518830/)  
+* Chris Orcutt | [Girlfriend](https://www.facebook.com/music.CJO/videos/626257534088033/) | [Don't Know What's Happening](https://www.facebook.com/music.CJO/videos/626255160754937/) | [Know You Gotta Man](https://www.facebook.com/music.CJO/videos/598399383540515/) | [Live @ SummerFest](https://www.facebook.com/orcudy/videos/1565031503518830/)  
 I have been writing and playing original acoustic music for the last 10 years.
 
 ### Writing
