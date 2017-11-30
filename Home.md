@@ -50,13 +50,13 @@ An iOS game about planes designed for kids. It was [released](https://itunes.app
 
 ### Robots
 
-* Medusa | [full info](https://github.com/orcudy/index/wiki/Medusa) | [video demo](http://bit.ly/demo-medusa )  
+* Medusa | [full info](https://github.com/orcudy/portfolio/wiki/Medusa) | [video demo](http://bit.ly/demo-medusa )  
 An autonomous maze navigating robot built on the Arduino platform that won 2nd place at the UCLA Open Project Space Robotics Race.
 
-* Picam | [full info](https://github.com/orcudy/index/wiki/Picam) | [video demo](https://vimeo.com/152344182)  
+* Picam | [full info](https://github.com/orcudy/portfolio/wiki/Picam) | [video demo](https://vimeo.com/152344182)  
 A camera system built on the Raspberry Pi platform that allows a user to control where a camera is pointing via a mobile phone.
 
-* Dumbo | [full info](https://github.com/orcudy/index/wiki/Dumbo) | [flight video](https://vimeo.com/album/3693518/video/147213131)  
+* Dumbo | [full info](https://github.com/orcudy/portfolio/wiki/Dumbo) | [flight video](https://vimeo.com/album/3693518/video/147213131)  
 A remote-controlled quad copter that was built from off the shelf parts in preparation (to learn how a quad copter flies and the components that go into a quad copter) for building an autonomous drone controllable through a mobile interface. 
 
 
