@@ -34,29 +34,29 @@ I have been writing and playing original acoustic music for the last 10 years.
 * Make School Notes | [Tutorial](https://www.makeschool.com/online-courses/tutorials/learn-how-to-build-make-school-notes-in-swift-3/welcome)  
 An online tutorial designed to teach the basics of iOS application development.
 
-* [E = MC^2](https://medium.com/@chrisorcutt/e-mc2-5015a71e390d)  
+* E = MC^2 | [Article](https://medium.com/@chrisorcutt/e-mc2-5015a71e390d)  
 An autobiographical piece about my journey through the education system.
 
 ### Apps
 
-* UCLALibrary | [full info](https://github.com/orcudy/portfolio/wiki/UCLALibrary) | [video demo](https://vimeo.com/album/3693502/video/148405704)  
+* UCLALibrary | [Info](https://github.com/orcudy/portfolio/wiki/UCLALibrary) | [Video Demo](https://vimeo.com/album/3693502/video/148405704)  
 An iOS utility app created to provide real-time operating hours, rental laptop availability, and navigation to all 11 of UCLA's libraries. 
 
-* eWeek | [full info](https://github.com/orcudy/portfolio/wiki/eWeek) | [video demo](https://vimeo.com/album/3693502/video/148404888)  
+* eWeek | [Info](https://github.com/orcudy/portfolio/wiki/eWeek) | [Video Demo](https://vimeo.com/album/3693502/video/148404888)  
 An iOS utility app built for UCLA's annual Engineering Week event. It was [released](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=981637936&mt=8) to the App Store in Spring, 2015.
 
-* Biplanes | [full info](https://github.com/orcudy/portfolio/wiki/Biplanes) | [video demo](https://vimeo.com/album/3693502/video/103840072)  
+* Biplanes | [Info](https://github.com/orcudy/portfolio/wiki/Biplanes) | [Video Demo](https://vimeo.com/album/3693502/video/103840072)  
 An iOS game about planes designed for kids. It was [released](https://itunes.apple.com/us/app/biplanes!/id904104087?ls=1&mt=8!) to the App Store in Summer, 2014.
 
 ### Robots
 
-* Medusa | [full info](https://github.com/orcudy/portfolio/wiki/Medusa) | [video demo](http://bit.ly/demo-medusa )  
+* Medusa | [Info](https://github.com/orcudy/portfolio/wiki/Medusa) | [Video Demo](http://bit.ly/demo-medusa )  
 An autonomous maze navigating robot built on the Arduino platform that won 2nd place at the UCLA Open Project Space Robotics Race.
 
-* Picam | [full info](https://github.com/orcudy/portfolio/wiki/Picam) | [video demo](https://vimeo.com/152344182)  
+* Picam | [Info](https://github.com/orcudy/portfolio/wiki/Picam) | [Video Demo](https://vimeo.com/152344182)  
 A camera system built on the Raspberry Pi platform that allows a user to control where a camera is pointing via a mobile phone.
 
-* Dumbo | [full info](https://github.com/orcudy/portfolio/wiki/Dumbo) | [flight video](https://vimeo.com/album/3693518/video/147213131)  
+* Dumbo | [Info](https://github.com/orcudy/portfolio/wiki/Dumbo) | [Video Demo](https://vimeo.com/album/3693518/video/147213131)  
 A remote-controlled quad copter that was built from off the shelf parts in preparation (to learn how a quad copter flies and the components that go into a quad copter) for building an autonomous drone controllable through a mobile interface. 
 
 
