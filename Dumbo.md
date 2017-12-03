@@ -1,6 +1,6 @@
-![](https://github.com/orcudy/index/blob/master/images/dumbo.jpg)
+![](https://github.com/orcudy/portfolio/blob/master/images/dumbo.jpg)
 
-Dumbo is a remote controlled quad copter that was built using off the shelf parts. The system was designed independently and did not rely on a DIY kit. Approximately one month went into researching quad copters prior to the build. The primary goal of the build was to better understand how quad copters are built and the aerodynamics behind their flight. The end goal of the project is to build a fully autonomous quad copter that can be controlled via a mobile application. 
+Dumbo is a remote controlled quad copter that was designed from scratch (not using a DIY kit) using off-the-shelf parts.
 
 The entire build process was documented in three blog posts: 
 
